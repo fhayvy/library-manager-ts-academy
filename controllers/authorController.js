@@ -1,4 +1,5 @@
 import Author from "../models/authors.js";
+import Book from "../models/books.js";
 
 // Creating an Author in the database
 export const createAuthor = async (req, res) => {

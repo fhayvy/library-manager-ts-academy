@@ -1,4 +1,4 @@
-import Attendant from '../models/attendant.js';
+import Attendant from '../models/attendants.js';
 
 export const createAttendant = async (req, res) => {
     try {
